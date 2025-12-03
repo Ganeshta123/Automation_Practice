@@ -1,0 +1,36 @@
+INFO     root:home_page.py:13 click on the shop button
+INFO     root:shop_page.py:19 Iteams clcicked
+INFO     root:shop_page.py:25 clicked on the item checkout
+INFO     root:checkout_page.py:11 grabing the text
+INFO     root:checkout_page.py:16 click on the checkout
+INFO     root:purchase_page.py:16 Enter the country name
+INFO     root:purchase_page.py:19 click on the country
+INFO     root:purchase_page.py:24 click on the checkbox
+INFO     root:purchase_page.py:30 click on the purchase
+INFO     root:purchase_page.py:37 Success message displayed
+INFO     root:purchase_page.py:38 Message: Ã—
+Success! Thank you! Your order will be delivered in next few weeks :-).
+2025-11-29 22:19:09,802 [INFO] click on the shop button
+2025-11-29 22:19:14,470 [INFO] Iteams clcicked
+2025-11-29 22:19:14,935 [INFO] clicked on the item checkout
+2025-11-29 22:19:19,171 [INFO] grabing the text
+2025-11-29 22:19:19,406 [INFO] click on the checkout
+2025-11-29 22:19:23,885 [INFO] Enter the country name
+2025-11-29 22:19:29,223 [INFO] click on the country
+2025-11-29 22:19:29,743 [INFO] click on the checkbox
+2025-11-29 22:19:34,231 [INFO] click on the purchase
+2025-11-29 22:19:38,454 [INFO] Success message displayed
+2025-11-29 22:19:38,454 [INFO] Message: ×
+Success! Thank you! Your order will be delivered in next few weeks :-).
+2025-11-29 22:24:05,652 [INFO] click on the shop button
+2025-11-29 22:24:10,285 [INFO] Iteams clcicked
+2025-11-29 22:24:10,584 [INFO] clicked on the item checkout
+2025-11-29 22:24:14,719 [INFO] grabing the text
+2025-11-29 22:24:14,839 [INFO] click on the checkout
+2025-11-29 22:24:19,184 [INFO] Enter the country name
+2025-11-29 22:24:24,537 [INFO] click on the country
+2025-11-29 22:24:25,094 [INFO] click on the checkbox
+2025-11-29 22:24:29,502 [INFO] click on the purchase
+2025-11-29 22:24:33,681 [INFO] Success message displayed
+2025-11-29 22:24:33,681 [INFO] Message: ×
+Success! Thank you! Your order will be delivered in next few weeks :-).

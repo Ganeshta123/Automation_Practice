@@ -1,0 +1,1 @@
+BaseURl="https://rahulshettyacademy.com/seleniumPractise/"

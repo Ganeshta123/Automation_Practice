@@ -1,0 +1,16 @@
+{
+  "shop_flow": [
+    {
+      "country": "India",
+      "product": "Samsung Note 8"
+    },
+    {
+      "country": "USA",
+      "product": "Nokia Edge"
+    },
+    {
+      "country": "Japan",
+      "product": "iPhone X"
+    }
+  ]
+}
