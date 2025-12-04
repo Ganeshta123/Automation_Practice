@@ -6,7 +6,7 @@ from Automation_Practice.PytestE2E_project.pages.checkout_page import CheckoutPa
 from Automation_Practice.PytestE2E_project.pages.home_page import HomePage
 from Automation_Practice.PytestE2E_project.pages.purchase_page import PurchasePage
 from Automation_Practice.PytestE2E_project.pages.shop_page import ShopPage
-#GanesH
+#GanesH I am pushing changes
 path="C:/Users/P467773/PycharmProjects/E2E/pythonProject5/PytestE2E_project/Data/test_data.json"
 data = json.load(open(path))
 
